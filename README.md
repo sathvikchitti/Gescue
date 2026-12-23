@@ -1,6 +1,6 @@
-﻿# VisionQ
+﻿# Gescue
 
-VisionQ uses a Windows webcam to move the pointer, select and open items, search, and enter handwritten text. The floating window shows a mirrored live preview. VisionQ processes camera frames and handwriting locally.
+Gescue uses a Windows webcam to move the pointer, select and open items, search, and enter handwritten text. The floating window shows a mirrored live preview. Gescue processes camera frames and handwriting locally.
 
 ## Run on Windows
 
@@ -12,7 +12,7 @@ Use 64-bit Python 3.13 with Tkinter and a webcam. Open PowerShell in this folder
 
 The first run creates a project-local virtual environment and downloads the MediaPipe hand and face models. Use `.\run.cmd --camera 1` to select a second webcam. If setup fails, rerun `setup.cmd`. If the webcam is unavailable, close other apps using it and check desktop-app camera access in Windows Settings.
 
-If VisionQ reports a Tcl/Tk startup error, run `python -m tkinter`. If that also fails, repair the Python installation's Tcl/Tk component.
+If Gescue reports a Tcl/Tk startup error, run `python -m tkinter`. If that also fails, repair the Python installation's Tcl/Tk component.
 
 ## Gesture controls
 
@@ -25,7 +25,7 @@ If VisionQ reports a Tcl/Tk startup error, run `python -m tkinter`. If that also
 | 4–6 | Bring two pinched hands together, pull them apart while pinched, then open both palms. | Open the Writing Board. |
 | 7 | Start with your hand away from your face. Bring the fingertip beside the outer corner of either eye and hold it there for about 0.6 seconds. | Open Windows Search or focus the active browser's address bar, and open the Writing Board. |
 
-Gestures start paused. Choose **Enable** or press **Ctrl+Alt+F8** to toggle them. VisionQ maps the pointer to the monitor it was on when you enabled gestures. To switch monitors, pause, move the pointer to the other monitor, and enable again. Choose **Draw** to draw in an active app such as Paint by holding a pinch and moving your hand.
+Gestures start paused. Choose **Enable** or press **Ctrl+Alt+F8** to toggle them. Gescue maps the pointer to the monitor it was on when you enabled gestures. To switch monitors, pause, move the pointer to the other monitor, and enable again. Choose **Draw** to draw in an active app such as Paint by holding a pinch and moving your hand.
 
 ## Write and search
 
